@@ -1,9 +1,9 @@
 class Maskotto < Formula
   desc "Connect coding apps to a Maskotto workspace"
   homepage "https://maskotto.bidrock.io"
-  url "https://raw.githubusercontent.com/bidrock/homebrew-tap/4b5ab3c1c22977aa9843f18cc516a558ef42b2cc/dist/maskotto-0.3.1-8decc4fc2a1c.tar.gz"
-  version "0.3.1"
-  sha256 "8decc4fc2a1c4e4712015ff640153a4b1c70d18891e8dfeff06ab1b364c44731"
+  url "https://raw.githubusercontent.com/bidrock/homebrew-tap/39c233e2ac57b9f25a85bc7822ba0eb71abda799/dist/maskotto-0.3.2.tar.gz"
+  version "0.3.2"
+  sha256 "dec05a3e1f5df0c437477fb7be306b7653b281a85a76bfdf4882d1fe2f055ad2"
   license :cannot_represent
 
   depends_on "python@3.14"
